@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@media print {
+  @page {
+    size: 80mm 100mm;
+    margin: 0;
+  }
+
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: white !important;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Hide sidebar and non-essential elements when printing */
+  aside, button, header, .no-print {
+    display: none !important;
+  }
+  
+  .screen-only {
+    display: none !important;
+  }
+
+  .thermal-print-area {
+    display: block !important;
+    position: static !important;
+    top: auto !important;
+    left: auto !important;
+    width: 80mm;
+    margin: 0;
+    padding: 4mm;
+    font-size: 10px;
+    font-family: monospace;
+    color: black;
+    background: white;
+  }
+}
+
+#pdf-receipt-content, #pdf-receipt-content * {
+  border-color: #000000 !important;
+  color: #000000;
+  outline-color: #000000 !important;
+  text-decoration-color: #000000 !important;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}

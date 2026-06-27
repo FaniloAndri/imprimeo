@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Gestion Pro final",
+  "description": "Application web pour gérer les livraisons, facturations, devis et dépenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
