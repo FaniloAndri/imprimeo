@@ -506,7 +506,7 @@ app.post('/api/backup/upload', upload.single('database'), async (req, res) => {
 async function startServer() {
   await initDb();
   
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   if (process.env.NODE_ENV !== 'production') {
     const vite = await createViteServer({
